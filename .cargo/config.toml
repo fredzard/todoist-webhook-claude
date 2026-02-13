@@ -1,0 +1,3 @@
+# Cross-compilation target for Azure Functions (Linux x64)
+[target.x86_64-unknown-linux-musl]
+linker = "rust-lld"
